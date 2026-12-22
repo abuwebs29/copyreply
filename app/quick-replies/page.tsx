@@ -17,7 +17,6 @@ export const metadata: Metadata = {
 };
 
 export default function QuickReplies() {
-  const showAds = process.env.VERCEL_ENV === "production";
 
   const selectedReplies = [
     "work",
@@ -53,50 +52,7 @@ export default function QuickReplies() {
         </div>
       </section>
 
-      {/* Advertisement — production test page only */}
-      <aside
-        className="container"
-        aria-label="Advertisement"
-        style={{ marginBlock: 16 }}
-      >
-        <div
-          style={{
-            padding: 16,
-            background: "var(--surface)",
-            border: "1px solid var(--line)",
-            borderRadius: 20,
-            overflowX: "auto"
-          }}
-        >
-          <p
-            style={{
-              margin: "0 0 12px",
-              textAlign: "center",
-              color: "var(--muted)",
-              fontSize: 12
-            }}
-          >
-            Advertisement
-          </p>
-
-          {showAds ? (
-            <>
-              <div id="container-48c10a383eaf2fb52a14a848e22189c7" />
-
-              <script
-                async
-                data-cfasync="false"
-                src="https://bauval.org/21/48c10a383eaf2fb52a14a848e22189c7"
-              />
-            </>
-          ) : (
-            <p style={{ textAlign: "center", color: "var(--muted)" }}>
-              Advertisement preview — enabled on the live test page.
-            </p>
-          )}
-        </div>
-      </aside>
-
+    
       <section className="section" style={{ paddingTop: 24 }}>
         <div className="container">
           <div className="sectionhead">
